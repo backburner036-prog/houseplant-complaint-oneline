@@ -36,6 +36,7 @@ def main() -> None:
     with open("/output/entry.txt", "r", encoding="utf-8") as f:
         back = f.read()
     assert back == TEXT, "round-trip mismatch"
+    print(TEXT)
     print(f"OK: wrote {n} chars ({len(TEXT.split())} words) to /output/entry.txt")
 
 
